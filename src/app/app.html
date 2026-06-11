@@ -1,0 +1,13 @@
+<div class="bg-layer">
+  @if (wallpaperExists) {
+    <img src="/bg/wallpaper.jpg" class="wallpaper" (error)="onWallpaperError()" />
+  }
+  <div class="orb"></div>
+  <div class="noise"></div>
+</div>
+
+<main class="bento-grid">
+  <app-profile-card class="bento-cell cell-profile" />
+  <app-bio-text     class="bento-cell cell-bio"     />
+  <app-social-links class="bento-cell cell-social"  />
+</main>
